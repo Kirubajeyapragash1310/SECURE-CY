@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+.container {
+  padding: 20px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.card {
+  background: #020617;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.card h2 {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.card p {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.alert {
+  background: #7f1d1d;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.bell {
+  float: right;
+  font-size: 20px;
+}
+
+.login-box {
+  width: 300px;
+  margin: 120px auto;
+  background: #020617;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+input, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #020617;
+  border: 1px solid #334155;
+  color: white;
+}
+
+button {
+  background: #2563eb;
+  border: none;
+  cursor: pointer;
+}

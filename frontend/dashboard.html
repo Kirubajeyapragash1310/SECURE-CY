@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Altura Secure Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Secure CY Dashboard <span class="bell">🔔 <span id="notify"></span></span></h1>
+
+  <!-- TOP SUMMARY -->
+  <div class="card-grid">
+    <div class="card"><h2>Total Users</h2><p id="users"></p></div>
+    <div class="card"><h2>Active Sessions</h2><p id="sessions"></p></div>
+    <div class="card"><h2>Security Status</h2><p id="status"></p></div>
+    <div class="card"><h2>Alerts Count</h2><p id="alertCount"></p></div>
+  </div>
+
+  <!-- ALERTS -->
+  <h2>🚨 Critical Alerts</h2>
+  <div id="alerts"></div>
+
+  <!-- ACTIVITY -->
+  <h2>📊 Activity Overview</h2>
+  <ul id="activity"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
